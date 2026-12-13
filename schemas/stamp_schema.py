@@ -19,7 +19,7 @@ class StampItem(BaseModel):
     )
     image_url: str = Field(
         ..., description="달성 시 보여줄 스탬프 이미지 URL. 미달성 칸은 앱의 자물쇠 아이콘으로 덮는다",
-        examples=["https://storage.googleapis.com/trailer-bucket/stamp/first_train_trip.png"],
+        examples=["https://storage.googleapis.com/trailer-bucket2/stamp/first_train_trip.png"],
     )
     achieved: bool = Field(..., description="달성 여부", examples=[True])
     progress: int = Field(

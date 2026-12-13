@@ -187,7 +187,7 @@ class TravelImageItem(BaseModel):
     )
     url: str = Field(
         ..., description="이미지 URL",
-        examples=["https://storage.googleapis.com/trailer-bucket/travel/12/photos/ab12cd.jpg"],
+        examples=["https://storage.googleapis.com/trailer-bucket2/travel/12/photos/ab12cd.jpg"],
     )
 
 
@@ -303,5 +303,5 @@ class TravelCoverImageResponse(BaseModel):
     cover_image_url: str | None = Field(
         None,
         description="적용된 대표 사진 URL. 해제하면 첫 일정 이미지, 그것도 없으면 지역 기본 사진 URL",
-        examples=["https://storage.googleapis.com/trailer-bucket/travel/12/ab12cd.jpg"],
+        examples=["https://storage.googleapis.com/trailer-bucket2/travel/12/ab12cd.jpg"],
     )
